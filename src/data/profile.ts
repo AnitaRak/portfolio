@@ -1,0 +1,129 @@
+import type { Profile } from "@/types/profile";
+
+export const profile: Profile = {
+  name: "Anita Rakotoarisoa",
+  title: "Développeuse Full-Stack",
+  stack: "React / TypeScript, Node.js / NestJS",
+  pitch:
+    "Développeuse full-stack avec 2 ans d’expérience sur des applications web, mobiles et SaaS, de l’analyse du besoin sur le terrain jusqu’à la mise en production. Master II Informatique.",
+  availability:
+    "Je recherche un CDI. Disponible immédiatement : Toulouse, télétravail ou mobilité partout en France.",
+  email: "anitatantely@gmail.com",
+  linkedin: "https://www.linkedin.com/in/anita-rakotoarisoa-941303224",
+
+  projects: [
+    {
+      name: "Mains Solidaires",
+      organization: "Deve Consult (alternance)",
+      period: "2025–2026",
+      context: "Plateforme de livraison solidaire pour le CCAS de La Possession, à La Réunion.",
+      tasks: [
+        "Analyse des tournées de livraison sur le terrain pour identifier les besoins à digitaliser.",
+        "API REST avec authentification par tokens et gestion des rôles.",
+        "Application mobile des livreurs et back-office web : tableaux de bord et suivi en temps réel.",
+        "Déploiement avec scripts de mise en production automatisés.",
+        "Recette utilisateur, formation des utilisateurs et rédaction des manuels.",
+      ],
+      stack: ["Laravel", "PostgreSQL", "React Native", "Expo", "Next.js", "VPS OVH", "Vercel", "EAS"],
+      result:
+        "Phase pilote d’un mois et demi sur le terrain, auprès de 4 livreurs et 40 bénéficiaires, menée en parallèle de l’ancien outil (Framaforms) pour valider la fiabilité des données.",
+    },
+    {
+      name: "Nutr’IA",
+      organization: "Festival des Mini-Entreprises",
+      period: "2025",
+      context:
+        "Application mobile basée sur l’IA pour une agriculture durable, conçue par une équipe de 4 : 2 informaticiens et 2 chimistes.",
+      tasks: ["Intégration du modèle d’IA de prédiction dans l’application mobile."],
+      stack: [],
+      result: "Champion National Digital 2025",
+    },
+    {
+      name: "Planora",
+      organization: "Deve Consult",
+      period: "2025–2026",
+      context: "SaaS humanitaire pour une ONG.",
+      tasks: [
+        "Formulaires métiers dynamiques, validés par des schémas Zod.",
+        "Cas d’usage métier en architecture hexagonale, couverts par des tests d’intégration.",
+        "Revues de code croisées en équipe.",
+      ],
+      stack: ["React", "TypeScript", "Node.js", "Zod"],
+    },
+    {
+      name: "Sites clients et outils internes",
+      organization: "Twen It, Antananarivo (Madagascar)",
+      period: "2023–2024",
+      context: "Sites web pour les clients de l’entreprise et application interne de gestion des tâches.",
+      tasks: [
+        "Sites responsives et optimisés (lazy loading), dont linkystar.com.",
+        "Back-end de l’application interne : API REST, calendriers et plannings.",
+        "Collecte et traitement de données pour alimenter les projets IA des clients.",
+      ],
+      stack: ["React", "Node.js", "MySQL"],
+      link: { href: "https://linkystar.com/", label: "Voir linkystar.com" },
+    },
+    {
+      name: "Application mobile Ketrika",
+      organization: "BICI, Antananarivo (Madagascar)",
+      period: "2022–2023",
+      context: "Version mobile du site Ketrika, connectée aux API du site.",
+      tasks: [
+        "Développement de l’application Android.",
+        "Maintenance d’un système de gestion de stock et documentation technique.",
+      ],
+      stack: ["Android"],
+    },
+  ],
+
+  skillGroups: [
+    {
+      category: "Frontend",
+      skills: ["React", "TypeScript", "Next.js", "JavaScript", "Zustand", "React Query", "Tailwind"],
+    },
+    { category: "Mobile", skills: ["React Native", "Expo", "EAS"] },
+    {
+      category: "Backend",
+      skills: ["Node.js", "NestJS", "Laravel", "Java (projets universitaires)", "API REST", "Zod"],
+    },
+    { category: "Bases de données", skills: ["PostgreSQL", "MongoDB", "MySQL", "Supabase", "Prisma"] },
+    { category: "DevOps et outils", skills: ["Docker", "Git", "Vercel", "VPS OVH", "Jira", "Figma"] },
+    {
+      category: "Méthodes",
+      skills: [
+        "Agile",
+        "Architecture hexagonale",
+        "Tests d’intégration",
+        "Revues de code",
+        "Recette utilisateur",
+      ],
+    },
+  ],
+
+  degrees: [
+    {
+      title: "Master II Informatique",
+      field: "Services Informatiques Connectés et Sécurisés, en alternance",
+      school: "Université de La Réunion",
+      period: "2025–2026",
+    },
+    {
+      title: "Master I Informatique",
+      field: "Ingénierie Informatique",
+      school: "Université de La Réunion",
+      period: "2024–2025",
+    },
+    {
+      title: "Licence Informatique",
+      field: "Option Développement",
+      school: "IT-University, Antananarivo",
+      period: "2020–2022",
+    },
+  ],
+
+  languages: [
+    { name: "Français", level: "courant" },
+    { name: "Malgache", level: "natif" },
+    { name: "Anglais", level: "courant (C1)" },
+  ],
+};

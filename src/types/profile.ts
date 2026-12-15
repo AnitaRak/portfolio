@@ -30,7 +30,7 @@ export interface Experience {
   company: string;
   contract?: string;
   location: string;
-  tasks: string[];
+  summary: string;
 }
 
 export interface Skill {

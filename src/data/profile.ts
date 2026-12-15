@@ -32,30 +32,21 @@ export const profile: Profile = {
       company: "Deve Consult",
       contract: "Alternance",
       location: "La Réunion",
-      tasks: [
-        "Mains Solidaires : analyse sur le terrain, API, back-office web, application mobile, déploiement et formation des utilisateurs.",
-        "Planora : formulaires métiers, architecture hexagonale, tests d’intégration et revues de code.",
-      ],
+      summary: "Mains Solidaires et Planora, de l’analyse du besoin à la mise en production.",
     },
     {
       period: "2023–2024",
       role: "Développeuse Full-Stack",
       company: "Twen It",
       location: "Antananarivo, Madagascar",
-      tasks: [
-        "Sites web clients, dont linkystar.com, et back-end d’une application interne de gestion des tâches.",
-        "Collecte et traitement de données pour les projets IA des clients.",
-      ],
+      summary: "Sites clients en React et API d’un outil interne de gestion des tâches.",
     },
     {
       period: "2022–2023",
       role: "Consultante Développeuse",
       company: "BICI",
       location: "Antananarivo, Madagascar",
-      tasks: [
-        "Version mobile Android du site Ketrika, connectée à ses API.",
-        "Maintenance d’un système de gestion de stock et documentation technique.",
-      ],
+      summary: "Application Android Ketrika et maintenance d’un système de gestion de stock.",
     },
   ],
 
@@ -125,7 +116,7 @@ export const profile: Profile = {
       context: "SaaS humanitaire pour une ONG.",
       tasks: [
         "Formulaires métiers dynamiques, validés par des schémas Zod.",
-        "Par exemple, la création d’un PPM en 5 étapes : informations, description, pays, budget et calendrier.",
+        "Par exemple, un formulaire de création en 5 étapes : informations, description, pays, budget et calendrier.",
         "Cas d’usage métier en architecture hexagonale, couverts par des tests d’intégration.",
         "Revues de code croisées en équipe.",
       ],
@@ -167,7 +158,7 @@ export const profile: Profile = {
         "Développement de l’application Android.",
         "Maintenance d’un système de gestion de stock et documentation technique.",
       ],
-      stack: ["Android"],
+      stack: ["Android", "Java"],
     },
   ],
 
@@ -182,7 +173,7 @@ export const profile: Profile = {
     { name: "Node.js", category: "Backend", logo: "/logos/nodejs.svg" },
     { name: "NestJS", category: "Backend", logo: "/logos/nestjs.svg" },
     { name: "Laravel", category: "Backend", logo: "/logos/laravel.svg" },
-    { name: "Java", category: "Projets universitaires", logo: "/logos/java.svg" },
+    { name: "Java", category: "Mobile", logo: "/logos/java.svg" },
     { name: "PostgreSQL", category: "Base de données", logo: "/logos/postgresql.svg" },
     { name: "MySQL", category: "Base de données", logo: "/logos/mysql.svg" },
     { name: "MongoDB", category: "Base de données", logo: "/logos/mongodb.svg" },
@@ -232,6 +223,6 @@ export const profile: Profile = {
   languages: [
     { name: "Français", level: "courant" },
     { name: "Malgache", level: "natif" },
-    { name: "Anglais", level: "intermédiaire (B2)" },
+    { name: "Anglais", level: "courant (C1)" },
   ],
 };

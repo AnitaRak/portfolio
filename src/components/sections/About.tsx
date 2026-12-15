@@ -26,10 +26,7 @@ export function About() {
         {profile.stats.map(({ value, label }) => (
           <div key={label} className="flex flex-col-reverse justify-end">
             <dt className="mt-2 max-w-[28ch] text-ink-soft">{label}</dt>
-            <dd className="text-5xl font-extrabold tracking-tight">
-              {value}
-              <span aria-hidden="true" className="text-accent">.</span>
-            </dd>
+            <dd className="text-5xl font-extrabold tracking-tight">{value}</dd>
           </div>
         ))}
       </dl>

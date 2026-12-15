@@ -17,14 +17,14 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: 80,
-          background: "#fafcfb",
-          color: "#17211e",
-          borderBottom: "48px solid #a9d3c1",
+          background: "#ffffff",
+          color: "#161616",
+          borderBottom: "48px solid #ff4a17",
         }}
       >
         <div style={{ fontSize: 104, letterSpacing: -4 }}>{profile.name}</div>
         <div style={{ fontSize: 48, marginTop: 28 }}>{profile.title}</div>
-        <div style={{ fontSize: 36, marginTop: 12, color: "#1c6b52" }}>{profile.stack}</div>
+        <div style={{ fontSize: 36, marginTop: 12, color: "#d63a0c" }}>{profile.stack}</div>
       </div>
     ),
     size,

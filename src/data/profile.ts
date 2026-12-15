@@ -11,12 +11,52 @@ export const profile: Profile = {
   email: "anitatantely@gmail.com",
   linkedin: "https://www.linkedin.com/in/anita-rakotoarisoa-941303224",
 
-  steps: [
-    { title: "Terrain", detail: "Observer les usages et identifier les besoins." },
-    { title: "API", detail: "Construire l’API REST, l’authentification et les rôles." },
-    { title: "Interfaces", detail: "Développer l’application mobile et le back-office web." },
-    { title: "Recette", detail: "Tester avec les utilisateurs et les former." },
-    { title: "Production", detail: "Déployer avec des scripts automatisés." },
+  location: "Toulouse, télétravail ou mobilité en France",
+  portrait: "/anita-rakotoarisoa.jpg",
+
+  about: [
+    "Développeuse full-stack avec 2 ans d’expérience et un Master II Informatique de l’Université de La Réunion. J’aime suivre un projet du début à la fin : comprendre le besoin sur le terrain, construire l’API et les interfaces, puis mettre en production.",
+    "J’ai travaillé sur une plateforme de livraison solidaire pour un CCAS, un SaaS humanitaire pour une ONG, et des sites et applications à Madagascar. En 2025, Nutr’IA a été Champion National Digital au Festival des Mini-Entreprises.",
+  ],
+
+  stats: [
+    { value: "2", label: "Années d’expérience" },
+    { value: "3", label: "Entreprises" },
+    { value: "40", label: "Bénéficiaires pendant le pilote de Mains Solidaires" },
+  ],
+
+  experiences: [
+    {
+      period: "2025–2026",
+      role: "Développeuse Full-Stack",
+      company: "Deve Consult",
+      contract: "Alternance",
+      location: "La Réunion",
+      tasks: [
+        "Mains Solidaires : analyse sur le terrain, API, back-office web, application mobile, déploiement et formation des utilisateurs.",
+        "Planora : formulaires métiers, architecture hexagonale, tests d’intégration et revues de code.",
+      ],
+    },
+    {
+      period: "2023–2024",
+      role: "Développeuse Full-Stack",
+      company: "Twen It",
+      location: "Antananarivo, Madagascar",
+      tasks: [
+        "Sites web clients, dont linkystar.com, et back-end d’une application interne de gestion des tâches.",
+        "Collecte et traitement de données pour les projets IA des clients.",
+      ],
+    },
+    {
+      period: "2022–2023",
+      role: "Consultante Développeuse",
+      company: "BICI",
+      location: "Antananarivo, Madagascar",
+      tasks: [
+        "Version mobile Android du site Ketrika, connectée à ses API.",
+        "Maintenance d’un système de gestion de stock et documentation technique.",
+      ],
+    },
   ],
 
   projects: [
@@ -66,7 +106,7 @@ export const profile: Profile = {
         "Participation à l’intégration du modèle d’IA de prédiction dans l’application.",
       ],
       stack: [],
-      result: "Champion National Digital 2025",
+      award: "Champion National Digital 2025",
       link: { href: "https://spirea.re/", label: "Découvrir la ferme Spiréa" },
     },
     {
@@ -131,28 +171,41 @@ export const profile: Profile = {
     },
   ],
 
-  skillGroups: [
-    {
-      category: "Frontend",
-      skills: ["React", "TypeScript", "Next.js", "JavaScript", "Zustand", "React Query", "Tailwind"],
-    },
-    { category: "Mobile", skills: ["React Native", "Expo", "EAS"] },
-    {
-      category: "Backend",
-      skills: ["Node.js", "NestJS", "Laravel", "Java (projets universitaires)", "API REST", "Zod"],
-    },
-    { category: "Bases de données", skills: ["PostgreSQL", "MongoDB", "MySQL", "Supabase", "Prisma"] },
-    { category: "DevOps et outils", skills: ["Docker", "Git", "Vercel", "VPS OVH", "Jira", "Figma"] },
-    {
-      category: "Méthodes",
-      skills: [
-        "Agile",
-        "Architecture hexagonale",
-        "Tests d’intégration",
-        "Revues de code",
-        "Recette utilisateur",
-      ],
-    },
+  skills: [
+    { name: "React", category: "Frontend", logo: "/logos/react.svg" },
+    { name: "Next.js", category: "Frontend", logo: "/logos/nextjs.svg" },
+    { name: "TypeScript", category: "Frontend", logo: "/logos/typescript.svg" },
+    { name: "JavaScript", category: "Frontend", logo: "/logos/javascript.svg" },
+    { name: "Tailwind", category: "Frontend", logo: "/logos/tailwindcss.svg" },
+    { name: "React Native", category: "Mobile", logo: "/logos/react.svg" },
+    { name: "Expo", category: "Mobile", logo: "/logos/expo.svg" },
+    { name: "Node.js", category: "Backend", logo: "/logos/nodejs.svg" },
+    { name: "NestJS", category: "Backend", logo: "/logos/nestjs.svg" },
+    { name: "Laravel", category: "Backend", logo: "/logos/laravel.svg" },
+    { name: "Java", category: "Projets universitaires", logo: "/logos/java.svg" },
+    { name: "PostgreSQL", category: "Base de données", logo: "/logos/postgresql.svg" },
+    { name: "MySQL", category: "Base de données", logo: "/logos/mysql.svg" },
+    { name: "MongoDB", category: "Base de données", logo: "/logos/mongodb.svg" },
+    { name: "Supabase", category: "Base de données", logo: "/logos/supabase.svg" },
+    { name: "Prisma", category: "Base de données", logo: "/logos/prisma.svg" },
+    { name: "Docker", category: "Outils", logo: "/logos/docker.svg" },
+    { name: "Git", category: "Outils", logo: "/logos/git.svg" },
+    { name: "Vercel", category: "Outils", logo: "/logos/vercel.svg" },
+    { name: "Figma", category: "Outils", logo: "/logos/figma.svg" },
+  ],
+  otherSkills: [
+    "Zustand",
+    "React Query",
+    "EAS",
+    "API REST",
+    "Zod",
+    "VPS OVH",
+    "Jira",
+    "Agile",
+    "Architecture hexagonale",
+    "Tests d’intégration",
+    "Revues de code",
+    "Recette utilisateur",
   ],
 
   degrees: [

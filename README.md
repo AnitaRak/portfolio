@@ -51,7 +51,3 @@ Le bouton « Télécharger mon CV » s'affiche dès que le fichier `public/cv.pd
 ## Images
 
 Le code des projets professionnels est privé : les photos illustrent leur contexte, ce ne sont pas des captures des applications, sauf pour linkystar.com qui est un site public. Les photos viennent de Wikimedia Commons et ont été redimensionnées et recadrées. L'auteur et la licence sont indiqués sous chaque photo.
-
-## Choix de conception
-
-L'itinéraire de l'accueil reprend l'idée d'une tournée de livraison, en référence au projet Mains Solidaires : il résume ma façon de travailler, du terrain à la mise en production. Son animation est désactivée pour les personnes qui ont demandé à réduire les mouvements.

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Hanken_Grotesk } from "next/font/google";
+import { Archivo, JetBrains_Mono } from "next/font/google";
 import type { ReactNode } from "react";
 
 import { profile } from "@/data/profile";
@@ -7,8 +7,8 @@ import { siteUrl } from "@/lib/site";
 
 import "./globals.css";
 
-const bricolage = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bricolage" });
-const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken" });
+const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo" });
+const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" });
 
 const title = `${profile.name} | ${profile.title}`;
 
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="fr" className={`${bricolage.variable} ${hanken.variable}`}>
+    <html lang="fr" className={`${archivo.variable} ${jetbrains.variable}`}>
       <body className="font-sans antialiased">{children}</body>
     </html>
   );

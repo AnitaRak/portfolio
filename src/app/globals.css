@@ -1,38 +1,32 @@
 @import "tailwindcss";
 
 @theme static {
-  --color-page: #fafcfb;
-  --color-ink: #17211e;
-  --color-muted: #56635e;
-  --color-line: #dbe4e0;
-  --color-tint: #e0f0e9;
-  --color-soft: #a9d3c1;
-  --color-accent: #1c6b52;
+  --color-ink: #161616;
+  --color-ink-soft: #666;
+  --color-line: #e9e7e2;
+  --color-soft: #f7f6f3;
+  --color-accent: #ff4a17;
+  /* Version foncée de l'orange, lisible pour les petits textes. */
+  --color-accent-deep: #d13506;
 
-  --font-sans: var(--font-hanken), sans-serif;
-  --font-display: var(--font-bricolage), sans-serif;
+  --font-sans: var(--font-archivo), sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background: var(--color-page);
+    scroll-padding-top: 4.5rem;
   }
 
   body {
+    background: #fff;
     color: var(--color-ink);
-    font-size: 1.0625rem;
-    line-height: 1.6;
   }
 
-  h1,
-  h2,
-  h3 {
-    font-family: var(--font-display);
-    font-weight: 600;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
+  ::selection {
+    background: var(--color-accent-deep);
+    color: #fff;
   }
 
   :focus-visible {
@@ -43,43 +37,25 @@
 
 @utility container-page {
   width: 100%;
-  max-width: 76rem;
+  max-width: 72rem;
   margin-inline: auto;
   padding-inline: 1.25rem;
 
-  @media (width >= 48rem) {
-    padding-inline: 2.5rem;
+  @media (width >= 40rem) {
+    padding-inline: 2rem;
   }
 }
 
 @layer components {
-  .hero-name {
-    font-size: clamp(2.75rem, 9vw, 7.4rem);
-    line-height: 0.95;
-    letter-spacing: -0.035em;
-  }
-
-  .link {
-    color: var(--color-accent);
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-
-  .link:hover {
-    text-decoration-thickness: 2px;
-  }
-
-  .route-line {
-    animation: draw-route 1.6s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  .rise {
+    animation: rise 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) backwards;
   }
 }
 
-@keyframes draw-route {
+@keyframes rise {
   from {
-    clip-path: inset(0 100% 0 0);
-  }
-  to {
-    clip-path: inset(0);
+    opacity: 0;
+    transform: translateY(24px);
   }
 }
 
@@ -88,7 +64,7 @@
     scroll-behavior: auto;
   }
 
-  .route-line {
+  .rise {
     animation: none;
   }
 }

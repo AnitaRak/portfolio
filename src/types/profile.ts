@@ -14,18 +14,30 @@ export interface Project {
   tasks: string[];
   stack: string[];
   result?: string;
+  award?: string;
   link?: { href: string; label: string };
   image: ProjectImage;
 }
 
-export interface Step {
-  title: string;
-  detail: string;
+export interface Stat {
+  value: string;
+  label: string;
 }
 
-export interface SkillGroup {
+export interface Experience {
+  period: string;
+  role: string;
+  company: string;
+  contract?: string;
+  location: string;
+  tasks: string[];
+}
+
+export interface Skill {
+  name: string;
   category: string;
-  skills: string[];
+  /** Chemin du logo dans public/. */
+  logo: string;
 }
 
 export interface Degree {
@@ -48,9 +60,14 @@ export interface Profile {
   availability: string;
   email: string;
   linkedin: string;
-  steps: Step[];
+  location: string;
+  portrait: string;
+  about: string[];
+  stats: Stat[];
+  experiences: Experience[];
   projects: Project[];
-  skillGroups: SkillGroup[];
+  skills: Skill[];
+  otherSkills: string[];
   degrees: Degree[];
   languages: Language[];
 }

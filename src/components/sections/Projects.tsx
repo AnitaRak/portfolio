@@ -4,8 +4,8 @@ import { profile } from "@/data/profile";
 
 export function Projects() {
   return (
-    <Section id="projets" title="Projets">
-      <div className="grid gap-5 md:grid-cols-2 md:gap-6">
+    <Section id="projets" title="Mes projets" number="02" tone="dark">
+      <div className="grid gap-x-8 gap-y-16 md:grid-cols-2">
         {profile.projects.map((project, index) => (
           <ProjectCard key={project.name} project={project} featured={index === 0} />
         ))}

@@ -1,0 +1,53 @@
+# Portfolio d'Anita Rakotoarisoa
+
+Mon portfolio de développeuse full-stack : mes projets, mes compétences, mon parcours et mes contacts, sur une seule page.
+
+**Site en ligne :** à venir
+
+## Stack
+
+- [Next.js](https://nextjs.org) (App Router), page générée statiquement
+- TypeScript en mode strict
+- Tailwind CSS
+- Déploiement prévu sur Vercel
+
+## Lancer le projet en local
+
+Prérequis : Node.js 20.9 ou plus récent.
+
+```bash
+npm install
+npm run dev
+```
+
+Le site est ensuite disponible sur http://localhost:3000.
+
+| Commande | Rôle |
+| --- | --- |
+| `npm run dev` | Serveur de développement |
+| `npm run build` | Build de production |
+| `npm start` | Sert le build de production |
+| `npm run lint` | Vérification ESLint |
+| `npm run typecheck` | Vérification des types |
+
+## Organisation
+
+```
+src/
+  app/          page, métadonnées, styles globaux, image Open Graph
+  components/
+    layout/     en-tête et pied de page
+    sections/   une section de la page par fichier
+    ui/         composants réutilisables
+  data/         contenu du site
+  lib/          configuration (URL du site, CV)
+  types/        types des données
+```
+
+Le contenu est séparé de l'affichage : pour modifier un projet ou une compétence, il suffit d'éditer `src/data/profile.ts`.
+
+Le bouton « Télécharger mon CV » s'affiche dès que le fichier `public/cv.pdf` existe au moment du build.
+
+## Choix de conception
+
+La bande rayée de l'accueil s'inspire du lamba, le tissu traditionnel malgache. Son animation est désactivée pour les personnes qui ont demandé à réduire les mouvements.

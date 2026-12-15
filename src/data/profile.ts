@@ -179,6 +179,6 @@ export const profile: Profile = {
   languages: [
     { name: "Français", level: "courant" },
     { name: "Malgache", level: "natif" },
-    { name: "Anglais", level: "courant (C1)" },
+    { name: "Anglais", level: "intermédiaire (B2)" },
   ],
 };

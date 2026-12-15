@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme static {
+  --color-page: #fafcfb;
+  --color-ink: #17211e;
+  --color-muted: #56635e;
+  --color-line: #dbe4e0;
+  --color-tint: #e0f0e9;
+  --color-soft: #a9d3c1;
+  --color-accent: #1c6b52;
+
+  --font-sans: var(--font-hanken), sans-serif;
+  --font-display: var(--font-bricolage), sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-page);
+  }
+
+  body {
+    color: var(--color-ink);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  @media (width >= 48rem) {
+    padding-inline: 2.5rem;
+  }
+}
+
+@layer components {
+  .hero-name {
+    font-size: clamp(2.75rem, 9vw, 7.4rem);
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+  }
+
+  .link {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  .thread {
+    animation: weave 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+}
+
+@keyframes weave {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .thread {
+    animation: none;
+  }
+}

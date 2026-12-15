@@ -1,3 +1,11 @@
+export interface ProjectImage {
+  src: string;
+  alt: string;
+  caption: string;
+  /** Auteur et licence, pour les photos qui ne sont pas de moi. */
+  credit?: { label: string; href: string };
+}
+
 export interface Project {
   name: string;
   organization: string;
@@ -7,6 +15,7 @@ export interface Project {
   stack: string[];
   result?: string;
   link?: { href: string; label: string };
+  image: ProjectImage;
 }
 
 export interface Step {

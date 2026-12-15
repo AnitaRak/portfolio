@@ -22,6 +22,15 @@ export const profile: Profile = {
   projects: [
     {
       name: "Mains Solidaires",
+      image: {
+        src: "/projects/mains-solidaires.jpg",
+        alt: "La ville de La Possession et l’océan, vus depuis les hauteurs",
+        caption: "La Possession, à La Réunion",
+        credit: {
+          label: "Alexandre Péribé, CC BY-SA 4.0",
+          href: "https://commons.wikimedia.org/wiki/File:Roche_Vert-Bouteille_2_-_Paysage_de_l%27%C3%AEle_de_La_R%C3%A9union.jpg",
+        },
+      },
       organization: "Deve Consult (alternance)",
       period: "2025–2026",
       context: "Plateforme de livraison solidaire pour le CCAS de La Possession, à La Réunion.",
@@ -38,6 +47,15 @@ export const profile: Profile = {
     },
     {
       name: "Nutr’IA",
+      image: {
+        src: "/projects/nutria.jpg",
+        alt: "Rizières en terrasses inondées, vues de haut",
+        caption: "Rizières à Madagascar",
+        credit: {
+          label: "BMR & MAM, CC BY-SA 2.0",
+          href: "https://commons.wikimedia.org/wiki/File:Madagascar_-_rizi%C3%A8res_(13667780314).jpg",
+        },
+      },
       organization: "Festival des Mini-Entreprises",
       period: "2025",
       context:
@@ -48,6 +66,15 @@ export const profile: Profile = {
     },
     {
       name: "Planora",
+      image: {
+        src: "/projects/planora.jpg",
+        alt: "Des bénévoles trient des conserves et des cartons de dons",
+        caption: "Tri de dons dans une banque alimentaire",
+        credit: {
+          label: "USEPA, domaine public",
+          href: "https://commons.wikimedia.org/wiki/File:November_15,_2012_Volunteers_at_the_Food_Bank_of_Delaware_sort_through_donations._(8266408915).jpg",
+        },
+      },
       organization: "Deve Consult",
       period: "2025–2026",
       context: "SaaS humanitaire pour une ONG.",
@@ -60,6 +87,11 @@ export const profile: Profile = {
     },
     {
       name: "Sites clients et outils internes",
+      image: {
+        src: "/projects/linkystar.jpg",
+        alt: "Page d’accueil du site LinkyStar",
+        caption: "Page d’accueil de linkystar.com",
+      },
       organization: "Twen It, Antananarivo (Madagascar)",
       period: "2023–2024",
       context: "Sites web pour les clients de l’entreprise et application interne de gestion des tâches.",
@@ -73,6 +105,15 @@ export const profile: Profile = {
     },
     {
       name: "Application mobile Ketrika",
+      image: {
+        src: "/projects/ketrika.jpg",
+        alt: "Les toits du marché d’Analakely et les maisons sur la colline",
+        caption: "Analakely, à Antananarivo",
+        credit: {
+          label: "Cactus0625, CC BY-SA 4.0",
+          href: "https://commons.wikimedia.org/wiki/File:Analakely_vu_d%27en_haut,_Madagascar_(96126).jpg",
+        },
+      },
       organization: "BICI, Antananarivo (Madagascar)",
       period: "2022–2023",
       context: "Version mobile du site Ketrika, connectée aux API du site.",

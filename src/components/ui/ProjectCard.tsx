@@ -1,4 +1,5 @@
 import { BadgeList } from "@/components/ui/BadgeList";
+import { ProjectFigure } from "@/components/ui/ProjectFigure";
 import type { Project } from "@/types/profile";
 
 interface ProjectCardProps {
@@ -7,7 +8,7 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project, featured = false }: ProjectCardProps) {
-  const { name, organization, period, context, tasks, stack, result, link } = project;
+  const { name, organization, period, context, tasks, stack, result, link, image } = project;
 
   return (
     <article
@@ -15,6 +16,8 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
         featured ? "md:col-span-2 md:grid md:grid-cols-2 md:gap-x-12 md:p-10" : ""
       }`}
     >
+      <ProjectFigure image={image} featured={featured} />
+
       <div>
         <h3 className={featured ? "text-3xl md:text-4xl" : "text-2xl"}>{name}</h3>
         <p className="mt-2 text-muted">

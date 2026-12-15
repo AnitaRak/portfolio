@@ -2,14 +2,14 @@
 
 Mon portfolio de développeuse full-stack : mes projets, mes compétences, mon parcours et mes contacts, sur une seule page.
 
-**Site en ligne :** à venir
+**Site en ligne :** [anitarakotoarisoa.vercel.app](https://anitarakotoarisoa.vercel.app)
 
 ## Stack
 
 - [Next.js](https://nextjs.org) (App Router), page générée statiquement
 - TypeScript en mode strict
 - Tailwind CSS
-- Déploiement prévu sur Vercel
+- Déploiement sur Vercel
 
 ## Lancer le projet en local
 

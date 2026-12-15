@@ -49,21 +49,22 @@ export const profile: Profile = {
     {
       name: "Nutr’IA",
       image: {
-        src: "/projects/nutria.jpg",
-        alt: "Rizières en terrasses inondées, vues de haut",
-        caption: "Rizières à Madagascar",
+        src: "/projects/spiruline.jpg",
+        alt: "Long bassin de culture de spiruline, à l’eau verte, sous une serre",
+        caption: "Bassin de spiruline à Argagnon, en France",
         credit: {
-          label: "BMR & MAM, CC BY-SA 2.0",
-          href: "https://commons.wikimedia.org/wiki/File:Madagascar_-_rizi%C3%A8res_(13667780314).jpg",
+          label: "Peter Potrowl, CC BY-SA 4.0",
+          href: "https://commons.wikimedia.org/wiki/File:Argagnon_-_Ferme_de_spiruline_-_2.jpg",
         },
       },
       organization: "Festival des Mini-Entreprises",
       period: "2025",
       context:
-        "Application mobile basée sur l’IA pour une agriculture durable, conçue par une équipe de 4 : 2 informaticiens et 2 chimistes.",
+        "Application mobile basée sur l’IA pour une culture durable de la spiruline, autour de Spiréa, une ferme aquacole de Sainte-Marie, à La Réunion. Conçue par une équipe de 4 : 2 informaticiens et 2 chimistes.",
       tasks: ["Intégration du modèle d’IA de prédiction dans l’application mobile."],
       stack: [],
       result: "Champion National Digital 2025",
+      link: { href: "https://spirea.re/", label: "Découvrir la ferme Spiréa" },
     },
     {
       name: "Planora",

@@ -33,11 +33,12 @@ export const profile: Profile = {
       },
       organization: "Deve Consult (alternance)",
       period: "2025–2026",
-      context: "Plateforme de livraison solidaire pour le CCAS de La Possession, à La Réunion.",
+      context: "Plateforme de livraison solidaire et de portage de menus pour le CCAS de La Possession, à La Réunion.",
       tasks: [
         "Analyse des tournées de livraison sur le terrain pour identifier les besoins à digitaliser.",
         "API REST avec authentification par tokens et gestion des rôles.",
-        "Application mobile des livreurs et back-office web : tableaux de bord et suivi en temps réel.",
+        "Back-office web : tableau de bord, suivi en temps réel, gestion des bénéficiaires, des tournées, des livraisons, des menus et des utilisateurs, rapports.",
+        "Application mobile des livreurs : aperçu de la journée, choix de la tournée, avancement des livraisons et adresse du prochain bénéficiaire.",
         "Déploiement avec scripts de mise en production automatisés.",
         "Recette utilisateur, formation des utilisateurs et rédaction des manuels.",
       ],
@@ -80,6 +81,7 @@ export const profile: Profile = {
       context: "SaaS humanitaire pour une ONG.",
       tasks: [
         "Formulaires métiers dynamiques, validés par des schémas Zod.",
+        "Par exemple, la création d’un PPM en 5 étapes : informations, description, pays, budget et calendrier.",
         "Cas d’usage métier en architecture hexagonale, couverts par des tests d’intégration.",
         "Revues de code croisées en équipe.",
       ],

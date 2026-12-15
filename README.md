@@ -46,7 +46,7 @@ src/
 
 Le contenu est séparé de l'affichage : pour modifier un projet ou une compétence, il suffit d'éditer `src/data/profile.ts`.
 
-Le bouton « Télécharger mon CV » s'affiche dès que le fichier `public/cv.pdf` existe au moment du build.
+Le CV proposé au téléchargement est le fichier `public/cv.pdf`.
 
 ## Images
 

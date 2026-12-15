@@ -154,11 +154,16 @@ export const profile: Profile = {
       organization: "BICI, Antananarivo (Madagascar)",
       period: "2022–2023",
       context: "Version mobile du site Ketrika, connectée aux API du site.",
-      tasks: [
-        "Développement de l’application Android.",
-        "Maintenance d’un système de gestion de stock et documentation technique.",
-      ],
-      stack: ["Android", "Java"],
+      tasks: ["Développement de l’application Android."],
+      stack: ["Android"],
+    },
+    {
+      name: "Système de gestion de stock",
+      organization: "BICI, Antananarivo (Madagascar)",
+      period: "2022–2023",
+      context: "Application de gestion de stock.",
+      tasks: ["Maintenance et amélioration de l’application.", "Rédaction de la documentation technique."],
+      stack: ["Java"],
     },
   ],
 
@@ -173,7 +178,7 @@ export const profile: Profile = {
     { name: "Node.js", category: "Backend", logo: "/logos/nodejs.svg" },
     { name: "NestJS", category: "Backend", logo: "/logos/nestjs.svg" },
     { name: "Laravel", category: "Backend", logo: "/logos/laravel.svg" },
-    { name: "Java", category: "Mobile", logo: "/logos/java.svg" },
+    { name: "Java", category: "Backend", logo: "/logos/java.svg" },
     { name: "PostgreSQL", category: "Base de données", logo: "/logos/postgresql.svg" },
     { name: "MySQL", category: "Base de données", logo: "/logos/mysql.svg" },
     { name: "MongoDB", category: "Base de données", logo: "/logos/mongodb.svg" },
@@ -223,6 +228,6 @@ export const profile: Profile = {
   languages: [
     { name: "Français", level: "courant" },
     { name: "Malgache", level: "natif" },
-    { name: "Anglais", level: "courant (C1)" },
+    { name: "Anglais", level: "niveau C1" },
   ],
 };

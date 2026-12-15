@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 import { profile } from "@/data/profile";
+import { cvPath } from "@/lib/site";
 
 const links = [
   { href: "#apropos", label: "À propos" },
@@ -12,7 +13,7 @@ const links = [
   { href: "#contact", label: "Contact" },
 ];
 
-export function Header({ cvPath }: { cvPath: string | null }) {
+export function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const close = () => setIsOpen(false);
 
@@ -56,15 +57,13 @@ export function Header({ cvPath }: { cvPath: string | null }) {
               {label}
             </a>
           ))}
-          {cvPath && (
-            <a
-              href={cvPath}
-              download="CV-Anita-Rakotoarisoa.pdf"
-              className="mt-2 rounded-full bg-accent-deep px-5 py-2.5 text-center font-semibold text-white transition-colors hover:bg-ink lg:mt-0"
-            >
-              Télécharger mon CV
-            </a>
-          )}
+          <a
+            href={cvPath}
+            download="CV-Anita-Rakotoarisoa.pdf"
+            className="mt-2 rounded-full bg-accent-deep px-5 py-2.5 text-center font-semibold text-white transition-colors hover:bg-ink lg:mt-0"
+          >
+            Télécharger mon CV
+          </a>
         </nav>
       </div>
     </header>

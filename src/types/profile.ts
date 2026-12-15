@@ -16,7 +16,7 @@ export interface Project {
   result?: string;
   award?: string;
   link?: { href: string; label: string };
-  image: ProjectImage;
+  image?: ProjectImage;
 }
 
 export interface Stat {

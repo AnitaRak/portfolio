@@ -7,12 +7,11 @@ import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Projects } from "@/components/sections/Projects";
 import { Training } from "@/components/sections/Training";
-import { cvPath } from "@/lib/site";
 
 export default function Home() {
   return (
     <>
-      <Header cvPath={cvPath} />
+      <Header />
       <main>
         <Hero />
         <ContactBar />

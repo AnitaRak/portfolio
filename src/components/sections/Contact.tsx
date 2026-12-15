@@ -22,11 +22,9 @@ export function Contact() {
             <ButtonLink href={profile.linkedin} variant="secondary">
               LinkedIn
             </ButtonLink>
-            {cvPath && (
-              <ButtonLink href={cvPath} variant="secondary" download="CV-Anita-Rakotoarisoa.pdf">
-                Télécharger mon CV
-              </ButtonLink>
-            )}
+            <ButtonLink href={cvPath} variant="secondary" download="CV-Anita-Rakotoarisoa.pdf">
+              Télécharger mon CV
+            </ButtonLink>
           </div>
         </div>
         <ContactForm recipient={profile.email} />

@@ -21,15 +21,9 @@ export function Hero() {
         </p>
         <div className="rise mt-8 flex flex-wrap gap-4 [animation-delay:0.25s]">
           <ButtonLink href="#projets">Voir mes projets</ButtonLink>
-          {cvPath ? (
-            <ButtonLink href={cvPath} variant="secondary" download="CV-Anita-Rakotoarisoa.pdf">
-              Télécharger mon CV
-            </ButtonLink>
-          ) : (
-            <ButtonLink href="#contact" variant="secondary">
-              Me contacter
-            </ButtonLink>
-          )}
+          <ButtonLink href={cvPath} variant="secondary" download="CV-Anita-Rakotoarisoa.pdf">
+            Télécharger mon CV
+          </ButtonLink>
         </div>
         <p className="rise mt-8 max-w-lg text-sm leading-relaxed font-medium text-ink-soft [animation-delay:0.35s]">
           {profile.availability}

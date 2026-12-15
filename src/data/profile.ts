@@ -61,7 +61,10 @@ export const profile: Profile = {
       period: "2025",
       context:
         "Application mobile basée sur l’IA pour une culture durable de la spiruline, autour de Spiréa, une ferme aquacole de Sainte-Marie, à La Réunion. Conçue par une équipe de 4 : 2 informaticiens et 2 chimistes.",
-      tasks: ["Intégration du modèle d’IA de prédiction dans l’application mobile."],
+      tasks: [
+        "Conception de la maquette de l’application mobile.",
+        "Participation à l’intégration du modèle d’IA de prédiction dans l’application.",
+      ],
       stack: [],
       result: "Champion National Digital 2025",
       link: { href: "https://spirea.re/", label: "Découvrir la ferme Spiréa" },

@@ -9,6 +9,11 @@ export interface Project {
   link?: { href: string; label: string };
 }
 
+export interface Step {
+  title: string;
+  detail: string;
+}
+
 export interface SkillGroup {
   category: string;
   skills: string[];
@@ -34,6 +39,7 @@ export interface Profile {
   availability: string;
   email: string;
   linkedin: string;
+  steps: Step[];
   projects: Project[];
   skillGroups: SkillGroup[];
   degrees: Degree[];

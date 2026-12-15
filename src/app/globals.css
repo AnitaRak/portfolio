@@ -69,14 +69,17 @@
     text-decoration-thickness: 2px;
   }
 
-  .thread {
-    animation: weave 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  .route-line {
+    animation: draw-route 1.6s cubic-bezier(0.4, 0, 0.2, 1) backwards;
   }
 }
 
-@keyframes weave {
+@keyframes draw-route {
   from {
-    transform: scaleY(0);
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
   }
 }
 
@@ -85,7 +88,7 @@
     scroll-behavior: auto;
   }
 
-  .thread {
+  .route-line {
     animation: none;
   }
 }

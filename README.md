@@ -50,4 +50,4 @@ Le bouton « Télécharger mon CV » s'affiche dès que le fichier `public/cv.pd
 
 ## Choix de conception
 
-La bande rayée de l'accueil s'inspire du lamba, le tissu traditionnel malgache. Son animation est désactivée pour les personnes qui ont demandé à réduire les mouvements.
+L'itinéraire de l'accueil reprend l'idée d'une tournée de livraison, en référence au projet Mains Solidaires : il résume ma façon de travailler, du terrain à la mise en production. Son animation est désactivée pour les personnes qui ont demandé à réduire les mouvements.

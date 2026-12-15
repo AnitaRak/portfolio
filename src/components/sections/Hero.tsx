@@ -1,5 +1,5 @@
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { Lamba } from "@/components/ui/Lamba";
+import { WorkRoute } from "@/components/ui/WorkRoute";
 import { profile } from "@/data/profile";
 import { cvPath } from "@/lib/site";
 
@@ -28,7 +28,7 @@ export function Hero() {
           </div>
         </div>
       </div>
-      <Lamba className="h-16 md:h-24" />
+      <WorkRoute steps={profile.steps} />
     </section>
   );
 }

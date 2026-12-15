@@ -1,4 +1,3 @@
-import { Lamba } from "@/components/ui/Lamba";
 import { profile } from "@/data/profile";
 
 export function Footer() {
@@ -7,7 +6,6 @@ export function Footer() {
       <p className="container-page pb-8 text-muted">
         {profile.name}, {new Date().getFullYear()}
       </p>
-      <Lamba className="h-4" />
     </footer>
   );
 }

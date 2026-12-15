@@ -11,6 +11,14 @@ export const profile: Profile = {
   email: "anitatantely@gmail.com",
   linkedin: "https://www.linkedin.com/in/anita-rakotoarisoa-941303224",
 
+  steps: [
+    { title: "Terrain", detail: "Observer les usages et identifier les besoins." },
+    { title: "API", detail: "Construire l’API REST, l’authentification et les rôles." },
+    { title: "Interfaces", detail: "Développer l’application mobile et le back-office web." },
+    { title: "Recette", detail: "Tester avec les utilisateurs et les former." },
+    { title: "Production", detail: "Déployer avec des scripts automatisés." },
+  ],
+
   projects: [
     {
       name: "Mains Solidaires",

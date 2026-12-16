@@ -67,7 +67,7 @@ export const profile: Profile = {
       context: "Plateforme de livraison solidaire et de portage de menus pour le CCAS de La Possession, à La Réunion.",
       tasks: [
         "Analyse des tournées de livraison sur le terrain pour identifier les besoins à digitaliser.",
-        "API REST avec authentification par tokens et gestion des rôles.",
+        "Reprise et évolution de l’API REST existante (près de 300 endpoints) : authentification par tokens, contrôle d’accès par rôles et permissions.",
         "Back-office web : tableau de bord, suivi en temps réel, gestion des bénéficiaires, des tournées, des livraisons, des menus et des utilisateurs, rapports.",
         "Application mobile des livreurs : aperçu de la journée, choix de la tournée, avancement des livraisons et adresse du prochain bénéficiaire.",
         "Déploiement avec scripts de mise en production automatisés.",
@@ -75,7 +75,7 @@ export const profile: Profile = {
       ],
       stack: ["Laravel", "PostgreSQL", "React Native", "Expo", "Next.js", "VPS OVH", "Vercel", "EAS"],
       result:
-        "Phase pilote d’un mois et demi sur le terrain, auprès de 4 livreurs et 40 bénéficiaires, menée en parallèle de l’ancien outil (Framaforms) pour valider la fiabilité des données.",
+        "Phase pilote de 6 semaines sur le terrain, auprès de 4 livreurs et 40 bénéficiaires, menée en parallèle de l’ancien outil (Framaforms) pour valider la fiabilité des données.",
     },
     {
       name: "Nutr’IA",
